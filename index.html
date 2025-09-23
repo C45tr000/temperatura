@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Conversor °C <=> °F</h1>
+        <div class="row">
+            <label for="modo"> Convertir a:</label>
+            <select name="" id="modo">
+                <option value="F"> Fahrenheit (desde°C)</option>
+                <option value="C">Celsius (desde °F)</option>
+            </select>
+        </div>
+        <div class>
+            <label for="valor">Temperatura</label>
+            <input id="valor" type="number" step="any" placeholder="Ej: 36.6"/>
+        </div>
+        <button id="bnt-convertir" type="button">Convertir</button>
+        <p id="resultado"></p>
+        <p id="error" class="error" aria-live="polite"></p>
+    </main>
+    <script src="scrip.js"></script>
+</body>
+</html>
